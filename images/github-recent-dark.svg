@@ -206,7 +206,7 @@
             
                 <g transform="translate(0, 128)" class="enter" style="animation-delay: 460ms;">
                     
-                        <a class="repo-link" href="https://github.com/ZCMarineRobotics/zc-marine-control" xlink:href="https://github.com/ZCMarineRobotics/zc-marine-control" target="_blank" rel="noopener noreferrer">
+                        <a class="repo-link" href="https://github.com/ZCMarineRobotics/zc-marine-drivers" xlink:href="https://github.com/ZCMarineRobotics/zc-marine-drivers" target="_blank" rel="noopener noreferrer">
                             <text x="0" y="0" class="repo-name">ZCMarineRobotics/zc-mar...</text>
                         </a>
                     
@@ -216,7 +216,7 @@
                     </g>
                     <text x="410" y="0" class="repo-date" text-anchor="end">2026-08-23</text>
                     
-                        <text x="0" y="14" class="repo-desc">PID controllers, thruster allocation, and...</text>
+                        <text x="0" y="14" class="repo-desc">Low-level nodes for communicating with ph...</text>
                     
                 </g>
             
