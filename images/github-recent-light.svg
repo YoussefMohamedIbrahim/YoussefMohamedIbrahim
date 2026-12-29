@@ -144,6 +144,22 @@
             
                 <g transform="translate(0, 0)" class="enter" style="animation-delay: 140ms;">
                     
+                        <a class="repo-link" href="https://github.com/YoussefMohamedIbrahim/integral-transforms-as-spectral-expansions" xlink:href="https://github.com/YoussefMohamedIbrahim/integral-transforms-as-spectral-expansions" target="_blank" rel="noopener noreferrer">
+                            <text x="0" y="0" class="repo-name">integral-transforms-as-...</text>
+                        </a>
+                    
+                    <g transform="translate(280, 0)">
+                        <circle cx="0" cy="-4" r="4" fill="#3572A5" />
+                        <text x="8" y="0" class="repo-meta">Python</text>
+                    </g>
+                    <text x="410" y="0" class="repo-date" text-anchor="end">2026-12-29</text>
+                    
+                        <text x="0" y="14" class="repo-desc">Animated Manim talk and report: Fourier, ...</text>
+                    
+                </g>
+            
+                <g transform="translate(0, 32)" class="enter" style="animation-delay: 220ms;">
+                    
                         <a class="repo-link" href="https://github.com/YoussefMohamedIbrahim/CoilGun" xlink:href="https://github.com/YoussefMohamedIbrahim/CoilGun" target="_blank" rel="noopener noreferrer">
                             <text x="0" y="0" class="repo-name">CoilGun</text>
                         </a>
@@ -158,7 +174,7 @@
                     
                 </g>
             
-                <g transform="translate(0, 32)" class="enter" style="animation-delay: 220ms;">
+                <g transform="translate(0, 64)" class="enter" style="animation-delay: 300ms;">
                     
                         <a class="repo-link" href="https://github.com/YoussefMohamedIbrahim/YoussefMohamedIbrahim" xlink:href="https://github.com/YoussefMohamedIbrahim/YoussefMohamedIbrahim" target="_blank" rel="noopener noreferrer">
                             <text x="0" y="0" class="repo-name">YoussefMohamedIbrahim</text>
@@ -171,22 +187,6 @@
                     <text x="410" y="0" class="repo-date" text-anchor="end">2026-12-24</text>
                     
                         <text x="0" y="14" class="repo-desc">My personal GitHub profile README.</text>
-                    
-                </g>
-            
-                <g transform="translate(0, 64)" class="enter" style="animation-delay: 300ms;">
-                    
-                        <a class="repo-link" href="https://github.com/YoussefMohamedIbrahim/integral-transforms-as-spectral-expansions" xlink:href="https://github.com/YoussefMohamedIbrahim/integral-transforms-as-spectral-expansions" target="_blank" rel="noopener noreferrer">
-                            <text x="0" y="0" class="repo-name">integral-transforms-as-...</text>
-                        </a>
-                    
-                    <g transform="translate(280, 0)">
-                        <circle cx="0" cy="-4" r="4" fill="#3572A5" />
-                        <text x="8" y="0" class="repo-meta">Python</text>
-                    </g>
-                    <text x="410" y="0" class="repo-date" text-anchor="end">2026-12-24</text>
-                    
-                        <text x="0" y="14" class="repo-desc">Animated Manim talk and report: Fourier, ...</text>
                     
                 </g>
             
